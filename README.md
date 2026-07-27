@@ -37,4 +37,4 @@ This script is free to use and modify for personal or educational purposes.
 
  video explanation
 
- https://drive.google.com/file/d/1Sm8wPnYMsR8Kq90hozwEFlGyFDrH1u4B/view?usp=drive_link
+ https://drive.google.com/file/d/1Sm8wPnYMsR8Kq90hozwEFlGyFDrH1u4B/view?usp=sharing
